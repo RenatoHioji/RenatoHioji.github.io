@@ -4,7 +4,6 @@ export const CONTACT = {
   fullName: 'Renato Hioji Okamoto Odake',
   shortName: 'Renato Odake',
   email: 'okamoto.hioji@gmail.com',
-  phone: '+55 (13) 99176-3933',
   linkedin: 'https://linkedin.com/in/renato-hioji-okamoto-odake',
   github: 'https://github.com/RenatoHioji',
   outboxRepo: 'https://github.com/RenatoHioji/outbox-pattern',
